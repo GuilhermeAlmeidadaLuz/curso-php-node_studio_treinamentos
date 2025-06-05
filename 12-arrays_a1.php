@@ -1,0 +1,64 @@
+06/03/2025
+<hr></hr>
+
+<?php 
+// Arrays - aula 12
+
+// $carro1 = "BMW";
+// $carro2 = "Veloster";
+// $carro3 = "Hilux";
+
+// ideal é criar um array para isso:
+$carros = array("BMW", "Veloster", "Hilux");
+
+// echo $carros;   // erro
+print_r($carros);   // função específica para exibir na tela o array
+echo "<hr>";
+// índices automáticos:
+echo $carros[0], "<hr>"; // com especificação de índice a exibição funciona
+echo $carros[1], "<hr>";
+echo $carros[2], "<hr>";
+
+// índices criados:
+echo "<br>Segundo array de carros: <br></br>";
+$carros2 = array(1 => "Mustang", 2 => "Ferrari", 3 => "Corolla");
+print_r($carros2);
+echo "<hr>";
+
+echo $carros2[1], "<hr>";
+echo $carros2[2], "<hr>";
+echo $carros2[3], "<hr>";
+
+// inserção no array:
+$carros2[] = "Amarok";  // sem especificar índice, insere ao final
+print_r($carros2);
+echo "<hr>";
+
+$carros2[10] = "Camaro"; // insere no índice especificado
+echo "Carro na posição 10: $carros2[10]", "<br>";
+print_r($carros2);
+echo "<hr>";
+
+$motos = array();
+print_r($motos);
+echo "<br>";
+
+$motos[] = "Yamaha";
+print_r($motos);
+echo "<br>";
+
+$motos[] = "Honda";
+print_r($motos);
+echo "<br>";
+
+$motos[5] = "Suzuki";
+echo "<br>Moto inserida na posição 5 do array motos: $motos[5]", "<br></br>";
+
+print_r($motos);
+echo "<hr>";
+
+$clientes = ["Rodrigo", "Felipe", "Bia"];
+print_r($clientes);
+echo "<hr><br>";
+
+?>

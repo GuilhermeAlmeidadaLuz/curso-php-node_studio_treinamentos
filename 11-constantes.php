@@ -18,20 +18,24 @@ define("CASADO", true);
 
 var_dump(NOME);
 echo "<hr>";
+
 var_dump(IDADE);
 echo "<hr>";
+
 var_dump(ALTURA);
 echo "<hr>";
+
 var_dump(CASADO);
 echo "<hr>";
 
 define("TIMES", ['vasco', 'flamengo', 'santos']);
 
-echo 'Meu nome é' . NOME . ' e minha idade é ' . IDADE . ' e minha altura é ' . ALTURA . '.';
+echo 'Meu nome é ' . NOME . ' e minha idade é ' . IDADE . ' e minha altura é ' . ALTURA . '.';      // . é operador de concatenação
 echo "<hr>";
 
 echo TIMES[1];
 var_dump(TIMES);
+echo var_dump(TIMES);
 echo "<hr>";
 
 function exibeNome()

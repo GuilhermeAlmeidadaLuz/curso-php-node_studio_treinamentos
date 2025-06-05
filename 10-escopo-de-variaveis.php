@@ -21,8 +21,7 @@ exibeNome();
 echo "<hr>";
 ///////////////////////////
 
-function exibeCidade()
-{
+function exibeCidade() {
     // ESCOPO LOCAL
     global $cidade;
     $cidade = "Rio de Janeiro";
