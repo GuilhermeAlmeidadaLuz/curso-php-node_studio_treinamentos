@@ -1,5 +1,5 @@
 <?php
-
+echo "04/06/2025";
 // ✅ is_array($array) = verificar se uma determinada variável é um array
 // ✅ in_array($valor, $array) = verifica se um determinado valor existe em alguma posição do array
 // ✅ array_keys($array) = retorna um novo array com as chaves do array passado como parâmetro
